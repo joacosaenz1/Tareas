@@ -1,0 +1,7 @@
+name = "bot-tareas"
+main = "src/index.js"
+compatibility_date = "2025-11-01"
+
+[vars]
+GITHUB_REPO = "joacosaenz1/Tareas"
+TIMEZONE = "America/Santiago"
